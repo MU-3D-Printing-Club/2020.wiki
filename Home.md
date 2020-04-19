@@ -1,1 +1,2 @@
-Welcome to the 2020 wiki!
+# [GitHub howto 1](https://youtu.be/sQ3rRMOk6_w)
+# [Github howto 2](https://youtu.be/sQ3rRMOk6_w)
